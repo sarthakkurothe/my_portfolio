@@ -11,10 +11,11 @@ type Props = {};
 export default function Hero({ }: Props) {
   const [text, count] = useTypewriter({
     words: [
-      "Hey, Sarthak Kurothe here ;)",
-      "I build things for the web apps.",
-      "Designing interfaces, building robust backend.",
-      "I learn new things everyday.",
+      "Hey, I'm Sarthak Kurothe ;)",
+      "Building systems that scale.",
+      "Passionate about backend engineering.",
+      "Fascinated by payments & distributed systems.",
+      "Curious mind. Engineering mindset.",
     ],
     loop: true,
     delaySpeed: 1000,
