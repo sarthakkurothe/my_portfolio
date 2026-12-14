@@ -1,6 +1,16 @@
 {
   "experience": [
     {
+      "clogo": "/companyLogo/visa_logo.jpg",
+      "title": "Software Engineer",
+      "company": "at, Visa",
+      "point1": "Developed backend services for Visa Commercial Cross Point, a B2B payments platform comprising 11 microservices, contributing 980+ commits across 3 core services using Java 17, Spring Boot, Apache Kafka, REST, and gRPC; led enrollment development across 8 REST endpoints, 2 gRPC APIs, and 13 JPA entities.",
+      "point2": "Engineered event-driven payment processing and Visa Direct payout workflows using Apache Kafka, idempotency keys, and transactional outbox patterns, implementing duplicate detection, safe payout recovery, Resilience4j retries, and circuit breakers to ensure reliable payment execution across 3 downstream services.",
+      "point3": "Strengthened payment security and data integrity by integrating Visa VEES encryption, implementing TLS/mTLS and optimistic locking across 6 core entities, and maintaining 500+ unit tests across 60 test classes using JUnit 5 and Mockito.",
+      "startDate": "May, 2026",
+      "endDate": "Present"
+    },
+    {
       "clogo": "/companyLogo/zeta.jpg",
       "title": "Software Engineer",
       "company": "at, Zeta",
@@ -8,7 +18,7 @@
       "point2": "Integrated MetisDataTransfer CRDs to enable PostgreSQL to Redshift streaming data replication for OLTP to OLAP analytics workloads.",
       "point3": "Resolved production incidents and on-call issues for the PayZapp prepaid wallet platform, using Grafana and Kibana to troubleshoot issues related to prepaid account workflows and user onboarding via bank CIF records.",
       "startDate": "August, 2025",
-      "endDate": "Present"
+      "endDate": "May, 2026"
     },
     {
       "clogo": "/companyLogo/allen.jpg",

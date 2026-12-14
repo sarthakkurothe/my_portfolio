@@ -74,9 +74,9 @@ export default function About({ }: Props) {
           <span className="text-blue-500 font-semibold">
             Software Engineer
           </span>{" "}
-          with a passion for building scalable and user-friendly web
-          applications. Currently, working in the PayZapp team on the HDFC Bank PayZapp application,
-          specifically on the prepaid wallet (PayZapp Account).
+          at Visa, working with the CMS PD team. I enjoy designing and building
+          scalable, reliable, and secure backend systems, with a focus on
+          microservices, distributed systems, and payment technologies.
           <br />
           <br />To see my work or projects feel free to check out my{" "}
           <span className="text-blue-500 font-semibold">
@@ -115,7 +115,7 @@ export default function About({ }: Props) {
           <br /> <br /> Alongside my tech endeavors, I am an avid reader
           and enjoy delving into subjects such as astronomy while enjoying a{" "}
           <span className="text-blue-500 font-semibold">
-            fresh cup of coffee!
+            sip of diet coke ;)
           </span>
         </p>
       </div>
