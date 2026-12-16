@@ -3,7 +3,7 @@
     {
       "clogo": "/companyLogo/visa_logo.jpg",
       "title": "Software Engineer",
-      "company": "at, Visa",
+      "company": "at Visa",
       "point1": "Developed backend services for Visa Commercial Cross Point, a B2B payments platform comprising 11 microservices, contributing 980+ commits across 3 core services using Java 17, Spring Boot, Apache Kafka, REST, and gRPC; led enrollment development across 8 REST endpoints, 2 gRPC APIs, and 13 JPA entities.",
       "point2": "Engineered event-driven payment processing and Visa Direct payout workflows using Apache Kafka, idempotency keys, and transactional outbox patterns, implementing duplicate detection, safe payout recovery, Resilience4j retries, and circuit breakers to ensure reliable payment execution across 3 downstream services.",
       "point3": "Strengthened payment security and data integrity by integrating Visa VEES encryption, implementing TLS/mTLS and optimistic locking across 6 core entities, and maintaining 500+ unit tests across 60 test classes using JUnit 5 and Mockito.",
@@ -13,7 +13,7 @@
     {
       "clogo": "/companyLogo/zeta.jpg",
       "title": "Software Engineer",
-      "company": "at, Zeta",
+      "company": "at Zeta",
       "point1": "Enabled Redis authentication and SSL/TLS encryption across 16 backend microservices to support secure and RBI-compliant connectivity for the PayZapp prepaid wallet platform.",
       "point2": "Integrated MetisDataTransfer CRDs to enable PostgreSQL to Redshift streaming data replication for OLTP to OLAP analytics workloads.",
       "point3": "Resolved production incidents and on-call issues for the PayZapp prepaid wallet platform, using Grafana and Kibana to troubleshoot issues related to prepaid account workflows and user onboarding via bank CIF records.",
@@ -23,7 +23,7 @@
     {
       "clogo": "/companyLogo/allen.jpg",
       "title": "SDE Intern",
-      "company": "at, Allen Digital",
+      "company": "at Allen Digital",
       "point1": "Built and optimized Next.js frontend interfaces to replace third-party tools like CleverTap, enabling in-house management of user cohorts and notification campaigns.",
       "point2": "Developed internal dashboards for campaign, cohort, and conversion analytics, reducing dependency on external tools by 50%.",
       "point3": "Collaborated with backend teams to integrate real-time APIs for alerts and notifications, improving campaign execution and reducing response time by 30%.",
@@ -33,7 +33,7 @@
     {
       "clogo": "/companyLogo/intervue_io_logo.jpeg",
       "title": "SDE Intern",
-      "company": "at, Intervue.io",
+      "company": "at Intervue.io",
       "point1": "Implemented Multi-Factor Authentication (MFA) using email and Google OAuth with TOTP (Speakeasy + QR-based verification), reducing unauthorized access by 40%.",
       "point2": "Built Developer Options with webhook configuration and secure token-based API access, enabling third-party integrations adopted by 5+ external partners.",
       "point3": "Enhanced core internal tools (Report Generation, External Interviewers) by shipping 3+ features, fixing 10+ UI/UX issues, and resolving critical bugs, cutting report generation time by 30%.",

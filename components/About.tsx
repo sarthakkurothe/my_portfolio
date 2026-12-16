@@ -20,7 +20,7 @@ export default function About({ }: Props) {
       viewport={{
         once: true,
       }}
-      className="flex flex-col relative h-screen text-center md:text-left md:flex-row max-w-7xl px-10 justify-evenly mx-auto items-center pt-16 lg:pt-28"
+      className="flex flex-col relative min-h-screen text-center md:text-left md:flex-row max-w-7xl px-10 justify-evenly mx-auto items-center pt-16 lg:pt-28"
     >
       <h3 className="ml-6 absolute top-[12%] md:top-32 uppercase tracking-[20px] text-gray-400 text-2xl">
         About
@@ -88,7 +88,6 @@ export default function About({ }: Props) {
               portfolio
               <span className="inline-flex text-black dark:text-white">
                 <svg
-                  className="with-icon_icon__MHUeb"
                   data-testid="geist-icon"
                   fill="none"
                   height="24"

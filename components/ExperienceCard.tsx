@@ -1,16 +1,7 @@
 import { motion } from "framer-motion";
+import Image from "next/image";
 import React from "react";
-
-type Props = {
-  clogo: string;
-  title: string;
-  company: string;
-  point1?: string;
-  point2?: string;
-  point3?: string;
-  startDate: string;
-  endDate: string;
-};
+import type { ExperienceItem } from "@/types/portfolio";
 
 export default function ExperienceCard({
   clogo,
@@ -21,19 +12,24 @@ export default function ExperienceCard({
   point3,
   startDate,
   endDate,
-}: Props) {
+}: ExperienceItem) {
   return (
     <article className="flex flex-col rounded-r-lg flex-shrink-0 snap-center backdrop-blur-sm font-outfit bg-slate-200/20 dark:bg-[#141414] transition-transform duration-200 overflow-hidden md:py-14 py-10 md:mt-10 border-l-2 border-gray-300 dark:border-gray-600 hover:border-blue-500 dark:hover:border-blue-500 md:max-w-3xl max-w-xs md:px-0 px-5">
       <div className="flex items-center md:pl-10">
-        <motion.img
+        <motion.div
           initial={{ opacity: 0, x: -5 }}
           transition={{ duration: 1 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          src={clogo}
-          className="object-cover h-10 w-10 rounded-full object-center xl:w-[55px] xl:h-[55px]"
-          alt={`${company} logo`}
-        />
+        >
+          <Image
+            src={clogo}
+            width={55}
+            height={55}
+            className="object-cover h-10 w-10 rounded-full object-center xl:w-[55px] xl:h-[55px]"
+            alt={`${company} logo`}
+          />
+        </motion.div>
         <div className="md:pl-4 pl-6 text-left">
           <h4 className="md:text-xl text-lg font-medium md:font-semibold text-black dark:text-white">{title}</h4>
           <p className="font-medium text-sm md:text-base md:pt-1 text-gray-800 dark:text-gray-300">{company}</p>
