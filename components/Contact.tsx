@@ -1,22 +1,8 @@
 import React from "react";
-import { useForm, SubmitHandler } from "react-hook-form";
-
-type Inputs = {
-  name: string;
-  email: string;
-  subject: string;
-  message: string;
-};
 
 type Props = {};
 
 export default function Contact({}: Props) {
-  const { register, handleSubmit } = useForm<Inputs>();
-
-  const onSubmit: SubmitHandler<Inputs> = (formData) => {
-    window.location.href = `mailto:nickkadam23@gmail.com?subject=${formData.subject}&body=${formData.message} - ${formData.name} - ${formData.email}`;
-  };
-
   return (
     <div className="h-screen relative flex flex-col text-center md:text-left md:flex-row max-w-7xl px-10 justify-evenly mx-auto items-center">
       <h3 className="absolute top-32 uppercase tracking-[20px] text-gray-500 text-2xl">
@@ -31,7 +17,13 @@ export default function Contact({}: Props) {
 
         <div className="flex flex-wrap gap-6 justify-center font-outfit text-xl font-extralight text-gray-500 mt-14">
           <p className="hover:text-black dark:hover:text-gray-300 duration-200">
-            <a href="https://twitter.com/SarthakKurothe">twitter</a>
+            <a
+              href="https://twitter.com/SarthakKurothe"
+              target="_blank"
+              rel="noreferrer"
+            >
+              twitter
+            </a>
             <span className="inline-flex">
               <svg
                 className="with-icon_icon__MHUeb"
@@ -53,7 +45,13 @@ export default function Contact({}: Props) {
             </span>
           </p>
           <p className="hover:text-black dark:hover:text-gray-300 duration-200">
-            <a href="https://www.linkedin.com/in/sarthakkurothe/">linkedin</a>
+            <a
+              href="https://www.linkedin.com/in/sarthakkurothe/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              linkedin
+            </a>
             <span className="inline-flex">
               <svg
                 className="with-icon_icon__MHUeb"
@@ -76,7 +74,13 @@ export default function Contact({}: Props) {
           </p>
 
           <p className="hover:text-black dark:hover:text-gray-300 duration-200">
-            <a href="https://github.com/sarthakkurothe">github</a>
+            <a
+              href="https://github.com/sarthakkurothe"
+              target="_blank"
+              rel="noreferrer"
+            >
+              github
+            </a>
             <span className="inline-flex">
               <svg
                 className="with-icon_icon__MHUeb"
@@ -99,39 +103,40 @@ export default function Contact({}: Props) {
           </p>
         </div>
 
-        <h5 className="mt-28">
-          <p className="text-xl font-md font-outfit text-gray-900 dark:text-gray-200 md:ml-5">
-            or drop a mail at{" "}
-            <a href="mailto:nickkadam23@gmail.com" className="cursor-pointer">
-              <span className="link link-underline link-underline-black">
-                {" "}
-                reachsarthakkurothe@gmail.com
-              </span>
-            </a>
-            <span className="inline-flex dark:text-white text-black">
-              <svg
-                className="with-icon_icon__MHUeb"
-                data-testid="geist-icon"
-                fill="none"
-                height="24"
-                shapeRendering="geometricPrecision"
-                stroke="currentColor"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="1.7"
-                viewBox="0 0 24 24"
-                width="24"
-                style={{
-                  width: "15px",
-                  height: "14px",
-                }}
-              >
-                <path d="M7 17L17 7"></path>
-                <path d="M7 7h10v10"></path>
-              </svg>
+        <p className="mt-28 text-xl font-md font-outfit text-gray-900 dark:text-gray-200 md:ml-5">
+          or drop a mail at{" "}
+          <a
+            href="mailto:reachsarthakkurothe@gmail.com"
+            className="cursor-pointer"
+          >
+            <span className="link link-underline link-underline-black">
+              {" "}
+              reachsarthakkurothe@gmail.com
             </span>
-          </p>
-        </h5>
+          </a>
+          <span className="inline-flex dark:text-white text-black">
+            <svg
+              className="with-icon_icon__MHUeb"
+              data-testid="geist-icon"
+              fill="none"
+              height="24"
+              shapeRendering="geometricPrecision"
+              stroke="currentColor"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="1.7"
+              viewBox="0 0 24 24"
+              width="24"
+              style={{
+                width: "15px",
+                height: "14px",
+              }}
+            >
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </span>
+        </p>
       </div>
 
       <div className="text-sm bottom-20 md:bottom-10 items-center justify-center absolute flex font-outfit text-gray-500">

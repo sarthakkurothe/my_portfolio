@@ -2,42 +2,25 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
 export default function DarkModeToggle() {
-  function applyThemeFromLocalStorage() {
-    const storedTheme = localStorage.getItem("theme");
-    if (storedTheme === "dark") {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-  }
-
-  useEffect(() => {
-    applyThemeFromLocalStorage();
-  }, []);
-
   const [isDarkMode, setIsDarkMode] = useState(false);
 
   useEffect(() => {
-    const storedTheme = localStorage.getItem("theme");
-    setIsDarkMode(storedTheme === "dark");
+    setIsDarkMode(document.documentElement.classList.contains("dark"));
   }, []);
 
   const toggleDarkMode = () => {
-    setIsDarkMode((prevMode) => {
-      const newMode = !prevMode;
-      if (newMode) {
-        document.documentElement.classList.add("dark");
-        localStorage.setItem("theme", "dark");
-      } else {
-        document.documentElement.classList.remove("dark");
-        localStorage.setItem("theme", "light");
-      }
-      return newMode;
-    });
+    const newMode = !isDarkMode;
+    document.documentElement.classList.toggle("dark", newMode);
+    localStorage.setItem("theme", newMode ? "dark" : "light");
+    setIsDarkMode(newMode);
   };
 
   return (
-    <button onClick={toggleDarkMode}>
+    <button
+      type="button"
+      aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+      onClick={toggleDarkMode}
+    >
       {isDarkMode ? (
         <motion.svg
           xmlns="http://www.w3.org/2000/svg"
