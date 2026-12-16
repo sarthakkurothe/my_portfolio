@@ -44,25 +44,17 @@ export default function Hero({ }: Props) {
         </h1>
 
         <div className="pt-4 lg:pt-4 font-outfit px-4 md:px-0">
-          <Link href="#about">
-            <button className={buttonClasses}>
-              about
-            </button>
+          <Link href="#about" className={`inline-block ${buttonClasses}`}>
+            about
           </Link>
-          <Link href={"#experience"}>
-            <button className={buttonClasses}>
-              experience
-            </button>
+          <Link href="#experience" className={`inline-block ${buttonClasses}`}>
+            experience
           </Link>
-          <Link href={"#skills"}>
-            <button className={buttonClasses}>
-              skills
-            </button>
+          <Link href="#skills" className={`inline-block ${buttonClasses}`}>
+            skills
           </Link>
-          <Link href={"#projects"}>
-            <button className={buttonClasses}>
-              projects
-            </button>
+          <Link href="#projects" className={`inline-block ${buttonClasses}`}>
+            projects
           </Link>
         </div>
       </div>

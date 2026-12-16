@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import React from "react";
-import Skill from "./Skill";
 import { SkillsScrolling } from "./SkillsScrolling";
 
 type Props = {};
@@ -11,7 +10,6 @@ function Skills({}: Props) {
       <h3 className="absolute top-32 uppercase tracking-[20px] text-gray-400 text-2xl z-10">
         Skills
       </h3>
-      {}
       <SkillsScrolling />
     </motion.div>
   );

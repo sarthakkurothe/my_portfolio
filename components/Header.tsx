@@ -28,6 +28,7 @@ export default function Header({}: Props) {
           <li>
             <a
               href="#hero"
+              aria-label="Home"
               className="text-gray-800 hover:text-gray-900 dark:hover:text-white dark:text-gray-400"
             >
               <svg
@@ -44,6 +45,9 @@ export default function Header({}: Props) {
           <li>
             <a
               href="https://twitter.com/SarthakKurothe"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Twitter"
               className="text-gray-800 hover:text-gray-900 dark:hover:text-white dark:text-gray-400"
             >
               <svg
@@ -59,6 +63,9 @@ export default function Header({}: Props) {
           <li>
             <a
               href="https://github.com/sarthakkurothe"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
               className="text-gray-800 hover:text-gray-900 dark:hover:text-white dark:text-gray-400"
             >
               <svg
@@ -78,6 +85,9 @@ export default function Header({}: Props) {
           <li>
             <a
               href="https://www.linkedin.com/in/sarthakkurothe/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
               className="text-gray-800 hover:text-gray-900 dark:hover:text-white dark:text-gray-400"
             >
               <svg
