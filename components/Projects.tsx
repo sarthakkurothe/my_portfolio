@@ -28,25 +28,25 @@ export default function Projects({ data }: Props) {
   };
 
   return (
-    <div className="min-h-screen relative flex flex-col overflow-hidden text-left md:flex-row max-w-full justify-evenly mx-auto items-center z-0">
-      <h3 className="absolute top-32 uppercase tracking-[20px] text-gray-400 text-2xl">
+    <div className="min-h-dvh-safe relative flex flex-col overflow-hidden text-left max-w-full justify-center mx-auto items-center z-0 pt-24 pb-12 gap-6 md:gap-10">
+      <h3 className="uppercase tracking-[12px] sm:tracking-[16px] md:tracking-[20px] pl-[12px] sm:pl-[16px] md:pl-[20px] text-gray-400 text-xl sm:text-2xl z-20">
         Projects
       </h3>
 
       {/* Arrows */}
       {data.length > 1 && (
-        <div className="absolute flex justify-between w-full z-40 pl-4 pr-2 md:max-w-2xl mt-16 md:mt-10 dark:text-white text-gray-800">
+        <div className="pointer-events-none absolute top-1/2 -translate-y-1/2 inset-x-0 mx-auto flex justify-between w-full z-40 px-3 sm:px-6 md:max-w-2xl dark:text-white text-gray-800">
           {/* Left Arrow */}
           <button
             type="button"
             aria-label="Previous project"
             disabled={indexAt === 0}
             onClick={slideToPrev}
-            className={
+            className={`pointer-events-auto ${
               indexAt === 0
                 ? "opacity-20 cursor-not-allowed"
                 : "opacity-100 cursor-pointer"
-            }
+            }`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -76,11 +76,11 @@ export default function Projects({ data }: Props) {
             aria-label="Next project"
             disabled={indexAt === data.length - 1}
             onClick={slideToNext}
-            className={
+            className={`pointer-events-auto ${
               indexAt === data.length - 1
                 ? "opacity-20 cursor-not-allowed"
                 : "opacity-100 cursor-pointer"
-            }
+            }`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -116,16 +116,16 @@ export default function Projects({ data }: Props) {
         >
           {data.map((project, i) => (
             <SwiperSlide key={project.id}>
-              <div className="w-screen flex-shrink-0 snap-center flex flex-col items-center justify-center p-10 md:p-44 min-h-screen mt-10 md:mt-28">
+              <div className="w-full flex-shrink-0 snap-center flex flex-col items-center justify-center px-4 sm:px-10 py-6">
                 <Image
                   width={400}
                   height={400}
-                  className="w-[300px] md:w-[400px] rounded-t-md object-contain cursor-grab"
+                  className="w-full max-w-[300px] sm:max-w-[360px] md:max-w-[400px] rounded-t-md object-contain cursor-grab"
                   src={project.imgurl}
                   alt={`${project.title} screenshot`}
                   priority={i === 0}
                 />
-                <div className="px-8 w-[300px] md:w-[400px] py-7 font-outfit shadow-lg bg-slate-100/20 dark:bg-gray-700/30 backdrop-blur-sm md:text-left rounded-b-md space-y-4 cursor-grab">
+                <div className="px-6 sm:px-8 w-full max-w-[300px] sm:max-w-[360px] md:max-w-[400px] py-6 sm:py-7 font-outfit shadow-lg bg-slate-100/20 dark:bg-gray-700/30 backdrop-blur-sm md:text-left rounded-b-md space-y-4 cursor-grab">
                   <h4 className="text-xl font-semibold md:text-2xl text-black dark:text-white">
                     {project.title}
                   </h4>
@@ -156,7 +156,7 @@ export default function Projects({ data }: Props) {
                     {project.content}
                   </p>
 
-                  <div className="flex gap-2 mt-2 font-normal dark:font-light text-sm items-center text-gray-700 dark:text-gray-400">
+                  <div className="flex flex-wrap gap-2 mt-2 font-normal dark:font-light text-sm items-center text-gray-700 dark:text-gray-400">
                     <span>tech stack used:</span>
                     {project.tech?.map((tech: ProjectTech, techIndex: number) => (
                       <Image
@@ -176,7 +176,7 @@ export default function Projects({ data }: Props) {
         </Swiper>
       </div>
 
-      <div className="w-full absolute top-[27%] bg-gradient-to-r from-blue-500 opacity-70 dark:opacity-30 left-0 h-[500px] -skew-y-12"></div>
+      <div className="w-full absolute top-[30%] bg-gradient-to-r from-blue-500 opacity-70 dark:opacity-30 left-0 h-[360px] md:h-[500px] -skew-y-12"></div>
     </div>
   );
 }

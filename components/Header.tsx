@@ -6,7 +6,7 @@ type Props = {};
 
 export default function Header({}: Props) {
   return (
-    <header className="sticky top-0 py-3 px-4 md:p-3 flex items-start justify-around md:mx-auto z-50 xl:items-center backdrop-blur-sm bg-slate-300/30 dark:bg-slate-800/40">
+    <header className="fixed top-0 inset-x-0 py-3 px-6 sm:px-4 md:p-3 flex items-center justify-between sm:justify-around md:mx-auto z-50 backdrop-blur-sm bg-slate-300/30 dark:bg-slate-800/40">
       <motion.div
         initial={{
           x: -500,
@@ -121,9 +121,13 @@ export default function Header({}: Props) {
           duration: 1.5,
           type: "tween",
         }}
-        className="flex flex-row items-center text-gray-800 hover:text-gray-900 dark:hover:text-white dark:text-gray-400 cursor-pointer space-x-2 pt-2 xl:pt-0"
+        className="flex flex-row items-center text-gray-800 hover:text-gray-900 dark:hover:text-white dark:text-gray-400 cursor-pointer space-x-2"
       >
-        <a href="#contact" className="inline-flex items-center gap-2">
+        <a
+          href="#contact"
+          aria-label="Get in touch"
+          className="inline-flex items-center gap-2"
+        >
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"

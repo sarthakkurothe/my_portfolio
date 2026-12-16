@@ -13,7 +13,7 @@ const skillChunks: Array<Array<[string, ReactNode]>> = Array.from(
 
 export function SkillsScrolling() {
   return (
-    <div className="h-[40rem] rounded-md flex flex-col antialiased bg-white dark:bg-black items-center justify-center relative overflow-hidden">
+    <div className="w-full py-6 md:py-10 rounded-md flex flex-col antialiased bg-white dark:bg-black items-center justify-center relative overflow-hidden">
       {skillChunks.map((chunk, index) => (
         <InfiniteMovingCards
           key={index}

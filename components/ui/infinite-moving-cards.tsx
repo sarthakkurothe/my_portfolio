@@ -31,7 +31,7 @@ export const InfiniteMovingCards = ({
     <div
       style={animationStyle}
       className={cn(
-        "scroller relative z-20 max-w-sm md:max-w-5xl overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]",
+        "scroller relative z-20 w-full max-w-[92vw] md:max-w-4xl lg:max-w-5xl overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]",
         className
       )}
     >
@@ -46,7 +46,7 @@ export const InfiniteMovingCards = ({
             <li
               key={isDuplicate ? `dup-${index}` : index}
               aria-hidden={isDuplicate || undefined}
-              className="flex items-center gap-2 mr-3 rounded-full py-2 px-5 w-max bg-neutral-50 dark:bg-neutral-800 text-black dark:text-neutral-50 shadow-sm border border-neutral-300 dark:border-neutral-700 font-outfit"
+              className="flex items-center gap-2 mr-3 rounded-full py-1.5 px-4 text-sm sm:text-base sm:py-2 sm:px-5 w-max bg-neutral-50 dark:bg-neutral-800 text-black dark:text-neutral-50 shadow-sm border border-neutral-300 dark:border-neutral-700 font-outfit"
             >
               {icon}
               <span>{title}</span>

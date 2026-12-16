@@ -14,8 +14,8 @@ export default function ExperienceCard({
   endDate,
 }: ExperienceItem) {
   return (
-    <article className="flex flex-col rounded-r-lg flex-shrink-0 snap-center backdrop-blur-sm font-outfit bg-slate-200/20 dark:bg-[#141414] transition-transform duration-200 overflow-hidden md:py-14 py-10 md:mt-10 border-l-2 border-gray-300 dark:border-gray-600 hover:border-blue-500 dark:hover:border-blue-500 md:max-w-3xl max-w-xs md:px-0 px-5">
-      <div className="flex items-center md:pl-10">
+    <article className="flex flex-col rounded-r-lg flex-shrink-0 snap-center backdrop-blur-sm font-outfit bg-slate-200/20 dark:bg-[#141414] transition-transform duration-200 overflow-hidden py-7 px-5 md:py-12 md:px-10 border-l-2 border-gray-300 dark:border-gray-600 hover:border-blue-500 dark:hover:border-blue-500 w-[85vw] sm:w-[75vw] md:w-[68vw] md:max-w-2xl lg:max-w-3xl">
+      <div className="flex items-center">
         <motion.div
           initial={{ opacity: 0, x: -5 }}
           transition={{ duration: 1 }}
@@ -36,13 +36,13 @@ export default function ExperienceCard({
         </div>
       </div>
 
-      <div className="px-0 md:px-10 text-left mt-6">
+      <div className="text-left mt-4 md:mt-6">
 
-        <p className="lowercase py-2 text-sm text-gray-800 dark:text-gray-400">
+        <p className="lowercase py-2 text-xs sm:text-sm text-gray-800 dark:text-gray-400">
           {startDate} - {endDate}
         </p>
 
-        <ul className="list-disc space-y-4 ml-5 dark:font-light font-normal text-black dark:text-gray-200 text-base mt-4">
+        <ul className="list-disc space-y-3 md:space-y-4 ml-5 dark:font-light font-normal text-black dark:text-gray-200 text-sm md:text-base mt-3 md:mt-4">
           {[point1, point2, point3].filter(Boolean).map((point, index) => (
             <li key={index}>{point}</li>
           ))}
