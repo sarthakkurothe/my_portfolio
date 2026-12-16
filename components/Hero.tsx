@@ -23,7 +23,7 @@ export default function Hero({ }: Props) {
     deleteSpeed: 20,
   });
   return (
-    <div className="pt-16 md:pt-28 h-screen flex flex-col space-y-8 items-center justify-center text-center overflow-hidden">
+    <div className="pt-16 md:pt-28 min-h-screen flex flex-col space-y-8 items-center justify-center text-center overflow-hidden">
       <BackgroundCircles />
       <Image
         width={200}

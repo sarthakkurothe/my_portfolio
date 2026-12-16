@@ -2,10 +2,11 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/swiper-bundle.css";
-import type { Swiper as SwiperType } from 'swiper';
+import type { Swiper as SwiperType } from "swiper";
+import type { Project, ProjectTech } from "@/types/portfolio";
 
 type Props = {
-  data: Array<any>;
+  data: Project[];
 };
 
 export default function Projects({ data }: Props) {
@@ -27,7 +28,7 @@ export default function Projects({ data }: Props) {
   };
 
   return (
-    <div className="h-screen relative flex flex-col overflow-hidden text-left md:flex-row max-w-full justify-evenly mx-auto items-center z-0">
+    <div className="min-h-screen relative flex flex-col overflow-hidden text-left md:flex-row max-w-full justify-evenly mx-auto items-center z-0">
       <h3 className="absolute top-32 uppercase tracking-[20px] text-gray-400 text-2xl">
         Projects
       </h3>
@@ -114,15 +115,15 @@ export default function Projects({ data }: Props) {
         onSlideChange={(swiper: SwiperType) => setIndexAt(swiper.activeIndex)}
         >
           {data.map((project, i) => (
-            <SwiperSlide key={i}>
-              <div className="w-screen flex-shrink-0 snap-center flex flex-col items-center justify-center p-10 md:p-44 h-screen mt-10 md:mt-28">
+            <SwiperSlide key={project.id}>
+              <div className="w-screen flex-shrink-0 snap-center flex flex-col items-center justify-center p-10 md:p-44 min-h-screen mt-10 md:mt-28">
                 <Image
                   width={400}
                   height={400}
                   className="w-[300px] md:w-[400px] rounded-t-md object-contain cursor-grab"
                   src={project.imgurl}
                   alt={`${project.title} screenshot`}
-                  priority
+                  priority={i === 0}
                 />
                 <div className="px-8 w-[300px] md:w-[400px] py-7 font-outfit shadow-lg bg-slate-100/20 dark:bg-gray-700/30 backdrop-blur-sm md:text-left rounded-b-md space-y-4 cursor-grab">
                   <h4 className="text-xl font-semibold md:text-2xl text-black dark:text-white">
@@ -157,9 +158,9 @@ export default function Projects({ data }: Props) {
 
                   <div className="flex gap-2 mt-2 font-normal dark:font-light text-sm items-center text-gray-700 dark:text-gray-400">
                     <span>tech stack used:</span>
-                    {project.tech?.map((tech: any, i: number) => (
+                    {project.tech?.map((tech: ProjectTech, techIndex: number) => (
                       <Image
-                        key={i}
+                        key={techIndex}
                         width={20}
                         height={20}
                         src={tech.tech}

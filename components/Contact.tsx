@@ -4,7 +4,7 @@ type Props = {};
 
 export default function Contact({}: Props) {
   return (
-    <div className="h-screen relative flex flex-col text-center md:text-left md:flex-row max-w-7xl px-10 justify-evenly mx-auto items-center">
+    <div className="min-h-screen relative flex flex-col text-center md:text-left md:flex-row max-w-7xl px-10 justify-evenly mx-auto items-center">
       <h3 className="absolute top-32 uppercase tracking-[20px] text-gray-500 text-2xl">
         Contact
       </h3>
@@ -26,7 +26,6 @@ export default function Contact({}: Props) {
             </a>
             <span className="inline-flex">
               <svg
-                className="with-icon_icon__MHUeb"
                 data-testid="geist-icon"
                 fill="none"
                 height="24"
@@ -54,7 +53,6 @@ export default function Contact({}: Props) {
             </a>
             <span className="inline-flex">
               <svg
-                className="with-icon_icon__MHUeb"
                 data-testid="geist-icon"
                 fill="none"
                 height="24"
@@ -83,7 +81,6 @@ export default function Contact({}: Props) {
             </a>
             <span className="inline-flex">
               <svg
-                className="with-icon_icon__MHUeb"
                 data-testid="geist-icon"
                 fill="none"
                 height="24"
@@ -116,7 +113,6 @@ export default function Contact({}: Props) {
           </a>
           <span className="inline-flex dark:text-white text-black">
             <svg
-              className="with-icon_icon__MHUeb"
               data-testid="geist-icon"
               fill="none"
               height="24"
@@ -154,7 +150,6 @@ export default function Contact({}: Props) {
         </p>
         <span className="inline-flex text-blue-500">
           <svg
-            className="with-icon_icon__MHUeb"
             data-testid="geist-icon"
             fill="none"
             height="24"
