@@ -17,7 +17,7 @@ export default function Home({
   return (
     <div
       id="mainBody"
-      className="dark:bg-black bg-white text-black dark:text-white h-screen snap-y snap-mandatory overflow-y-scroll overflow-x-hidden z-0 scrollbar-track-transparent scrollbar-thumb-slate-500/20 scrollbar-thin"
+      className="dark:bg-black bg-white text-black dark:text-white h-dvh-safe snap-y snap-proximity md:snap-mandatory overflow-y-scroll overflow-x-hidden z-0 scrollbar-track-transparent scrollbar-thumb-slate-500/20 scrollbar-thin"
     >
       <Head>
         <title>Sarthak Kurothe</title>
@@ -26,7 +26,8 @@ export default function Home({
           content="Sarthak Kurothe is a software developer, expertise in both frontend and backend frameworks. Explore Sarthak's latest projects and accomplishments, and learn more about his expertise in software development. Connect with Sarthak today to collaborate on your next software development project."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" href="/sk-logo.png" />
+        <link rel="apple-touch-icon" href="/sk-logo.png" />
       </Head>
 
       {/* Header */}
